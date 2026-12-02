@@ -1,0 +1,10 @@
+/PLAN.md
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv-domestic/
+outputs/
+/extra-domestic-llms/

@@ -1,0 +1,9 @@
+{
+  "fictional": true,
+  "previous_total_krw": 30000,
+  "current_total_krw": 35000,
+  "current_items": [
+    {"name": "기본료", "amount_krw": 30000},
+    {"name": "데이터 추가 사용료", "amount_krw": 5000}
+  ]
+}
